@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://codewithfuzail.github.io/sitemap.xml
+Sitemap: https://codewithfuzail.github.io/mathakhatao-quiz/sitemap.xml
+Sitemap: https://codewithfuzail.github.io/abhawa/sitemap.xml
